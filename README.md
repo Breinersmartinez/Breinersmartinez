@@ -32,6 +32,12 @@ Gestión de citas médicas: pacientes, médicos, consultorios, sedes y usuarios.
 - Auditoría y reglas de negocio con triggers en Oracle.
 - `Java` `Spring Boot 3` `Oracle XE` `React` `Docker`
 
+#### [SdnShare: backend de monitoreo](https://github.com/JosephRodriri/SdnShare/tree/BreinerMartinezDev/application/backend)
+Backend que monitorea un laboratorio de redes SDN. Proyecto de investigación en equipo del semillero SEDNET. Mi parte fue el backend.
+- Tareas programadas que consultan InfluxDB y Prometheus y guardan las métricas en PostgreSQL.
+- Detección de posibles ataques DDoS con umbrales configurables y alertas en tiempo real por WebSocket.
+- `Java 17` `Spring Boot` `PostgreSQL` `WebSocket` `JWT`
+
 #### [Spring Security con JWT, paso a paso](https://github.com/Breinersmartinez/spring-security-jwt)
 Proyecto de aprendizaje con una guía y una etiqueta de git por cada paso.
 - Access token de 15 minutos y refresh token con rotación y detección de reutilización.
